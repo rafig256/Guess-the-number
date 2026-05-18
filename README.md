@@ -28,3 +28,5 @@ You can run this project in two ways:
 1. Clone or download the repository:
    ```bash
    git clone https://github.com/rafig256/Guess-the-number.git
+
+This is a practice project.
